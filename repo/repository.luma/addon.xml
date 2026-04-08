@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<addon id="repository.luma" name="Luma Repository" version="1.0.0" provider-name="monsterzrkoolz">
+<addon id="repository.luma" name="Luma Repository" version="1.0.1" provider-name="monsterzrkoolz">
     <extension point="xbmc.addon.repository" name="Example Repository">
         <dir>
             <info compressed="false">https://raw.githubusercontent.com/monsterzrkoolz/repository.luma/master/repo/zips/addons.xml</info>

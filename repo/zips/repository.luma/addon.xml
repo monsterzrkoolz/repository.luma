@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<addon id="repository.luma" name="Luma Repository" version="1.0.0" provider-name="monsterzrkoolz">
+<addon id="repository.luma" name="Luma Repository" version="1.0.1" provider-name="monsterzrkoolz">
     <extension point="xbmc.addon.repository" name="Example Repository">
         <dir>
-            <info compressed="false">https://raw.githubusercontent.com/monsterzrkoolz/repository.luma/main/repo/zips/addons.xml</info>
-            <checksum>https://raw.githubusercontent.com/monsterzrkoolz/repository.luma/main/repo/zips/addons.xml.md5</checksum>
-            <datadir zip="true">https://raw.githubusercontent.com/monsterzrkoolz/repository.luma/main/repo/zips/</datadir>
+            <info compressed="false">https://raw.githubusercontent.com/monsterzrkoolz/repository.luma/master/repo/zips/addons.xml</info>
+            <checksum>https://raw.githubusercontent.com/monsterzrkoolz/repository.luma/master/repo/zips/addons.xml.md5</checksum>
+            <datadir zip="true">https://raw.githubusercontent.com/monsterzrkoolz/repository.luma/master/repo/zips/</datadir>
         </dir>
     </extension>
     <extension point="xbmc.addon.metadata">
